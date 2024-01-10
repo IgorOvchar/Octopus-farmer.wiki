@@ -1,4 +1,4 @@
-## Discord GM [Server name]
+## GM [Server name]
 1. Описание работы
  - открывает [Discord](https://discord.com/app)
  - проверяет залогинен ли аккаунт
