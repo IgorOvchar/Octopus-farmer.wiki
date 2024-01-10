@@ -1,6 +1,6 @@
 # Follow twitter
 1. Параметры 
-   - twitter username -> ссылка (ссылки) на страницу twitter (разделитель между ссылками "|" )
+   - twitter username -> ссылка (ссылки) на страницу twitter (разделитель между ссылками "|" ). 
      Пример ввода -> https://twitter.com/username или https://twitter.com/username1|https://twitter.com/username2
 2. Описание работы
    - открывает [twitter](https://twitter.com)
@@ -10,7 +10,7 @@
    - аккаунт должен быть залогинен в [twitter](https://twitter.com)
 # Like and retweet
 1. Параметры 
-   - link post -> ссылка (ссылки) на пост twitter (разделитель между ссылками "|" )
+   - link post -> ссылка (ссылки) на пост twitter (разделитель между ссылками "|" ).
      Пример ввода -> https://twitter.com/post или https://twitter.com/post1|https://twitter.com/post2
    - like post -> при включении флага ставит like посту
    - retweet -> при включении флага делает retweet поста
