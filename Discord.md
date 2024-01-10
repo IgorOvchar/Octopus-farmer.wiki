@@ -10,5 +10,7 @@
 3. Требования
  - аккаунт должен быть залогинен в [Discord](https://discord.com/app)
  - на аккаунте должен быть Server [Server name]
+
 ! при не выполнении данных требований функция вернет соответствующую запись 
+
 ![image](https://github.com/IgorOvchar/Octopus-farmer/assets/112720105/b540bf9a-0bd1-4625-8487-173f8d278643)
