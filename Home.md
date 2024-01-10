@@ -10,3 +10,6 @@ Automation of actions in the browser from ADSPower
 # [Projects](https://github.com/IgorOvchar/Octopus-farmer/wiki/Projects)
 1. [Discord](https://github.com/IgorOvchar/Octopus-farmer/wiki/Discord)
    - [Discord GM [Server name]](https://github.com/IgorOvchar/Octopus-farmer/wiki/Discord#discord-gm-server-name)
+2. [Twitter](https://github.com/IgorOvchar/Octopus-farmer/wiki/Twitter)
+   - [Follow twitter](https://github.com/IgorOvchar/Octopus-farmer/wiki/Twitter#follow-twitter)
+   - [Like and retweet](https://github.com/IgorOvchar/Octopus-farmer/wiki/Twitter#like-and-retweet)
