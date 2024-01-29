@@ -1,7 +1,7 @@
 # Follow twitter
 1. Параметры 
    - twitter username -> ссылка (ссылки) на страницу twitter (разделитель между ссылками "|" ). 
-     Пример ввода -> https://twitter.com/username или https://twitter.com/username1|https://twitter.com/username2
+     Пример ввода -> username для https://twitter.com/username или username1|username2
 2. Описание работы
    - открывает [twitter](https://twitter.com)
    - проверяет залогинен ли аккаунт
