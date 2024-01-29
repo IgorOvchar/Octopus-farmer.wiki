@@ -15,3 +15,5 @@
 2. [Twitter](https://github.com/IgorOvchar/Octopus-farmer/wiki/Twitter)
    - [Follow twitter](https://github.com/IgorOvchar/Octopus-farmer/wiki/Twitter#follow-twitter)
    - [Like and retweet](https://github.com/IgorOvchar/Octopus-farmer/wiki/Twitter#like-and-retweet)
+3. [Gitpassport](https://github.com/IgorOvchar/Octopus-farmer/wiki/Gitpassport)  
+   - [update_stamps](https://github.com/IgorOvchar/Octopus-farmer/wiki/Gitpassport#update_stamps)
