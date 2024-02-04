@@ -81,13 +81,14 @@
 
 ## Типы параметров
 ### Общие параметры запуска 
-`На скриншоте обозначено, как all_functions` 
 - Количество одновременно работающих потоков (Number of processes)  
 - Пауза между запуском потоков (Pause between start)  
 - Открыть окно для работы в ручном режиме при возникновении ошибки (Open handle work after ERRORS)  
 - Продолжать ли прогон после возникновения ошибок (Continue after function error)
 - Рандомизировать ли порядок открытия профилей (Random profile open)
-- Рандомизировать ли порядок вызова функций (Random functions start)
+- Рандомизировать ли порядок вызова функций (Random functions start)  
+
+На [скриншоте](https://github.com/IgorOvchar/Octopus-farmer/wiki/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D0%B0-%28arsi44%29/_edit#%D0%BE%D0%BA%D0%BD%D0%BE-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B5%D0%B9) обозначено, как all_functions.
 
 ### Функциональные параметры запуска
 
@@ -99,7 +100,7 @@
 - Булево значение
 - Именованный список
 
-На [скриншоте](https://github.com/IgorOvchar/Octopus-farmer/wiki/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D0%B0-%28arsi44%29/_edit#%D0%BE%D0%BA%D0%BD%D0%BE-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B5%D0%B9) обозначено, как test_test и test_test1 при условии, что название функций test и test1   
+На [скриншоте](https://github.com/IgorOvchar/Octopus-farmer/wiki/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D0%B0-%28arsi44%29/_edit#%D0%BE%D0%BA%D0%BD%D0%BE-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B5%D0%B9) обозначено, как test_test и test_test1 при условии, что названия функций test и test1.  
 
 ### Примеры функциональных параметров:
 
